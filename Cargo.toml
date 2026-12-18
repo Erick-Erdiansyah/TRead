@@ -1,0 +1,11 @@
+[package]
+name = "eread"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zip = "9.9.0"
+roxmltree = "0.21.3"
+scraper = "0.29.0"
+terminal_size = "0.4.4"
+image = "0.25.10"
